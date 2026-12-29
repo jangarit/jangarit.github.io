@@ -9,6 +9,7 @@ Proyectos WEB Jangaritb - PROYECTOS WEB.csv
 # Exclude an entire directory
 # node_modules/
 /projects/Pending/
+/__pycache__
 
 # Exclude all files with a specific extension
 #*.log

@@ -233,6 +233,7 @@ blockquote {
   margin-top: 20px;
   padding: 20px 60px 50px;
   display: flex;
+  overflow-x: clip;
 }
 
 .section.with-utility {
@@ -243,7 +244,7 @@ blockquote {
 .section.with-z-index {
   z-index: 100;
   justify-content: center;
-  width: 100vw;
+  width: 100%;
   margin-top: 50px;
   display: flex;
 }
@@ -834,6 +835,8 @@ blockquote {
   padding-bottom: 0;
   display: flex;
   position: relative;
+  width: 100%;
+  overflow-x: clip;
 }
 
 .top-hero.for-inner {
@@ -996,6 +999,7 @@ blockquote {
   justify-content: center;
   align-items: center;
   display: flex;
+  overflow-x: clip;
 }
 
 .loader-badge {
@@ -1349,6 +1353,7 @@ blockquote {
 
 .hero-video {
   cursor: none;
+  width: 100%;
   height: 80vh;
   position: relative;
 }
@@ -1688,7 +1693,8 @@ blockquote {
   inset: 0% 0% 0% auto;
 }
 
-.hero-images.left, .top-title-overflow {
+.hero-images.left,
+.top-title-overflow {
   position: relative;
 }
 
@@ -1847,7 +1853,7 @@ blockquote {
 
 .footer {
   z-index: 30;
-  width: 100vw;
+  width: 100%;
   padding: 50px var(--page-margin--margin-70px) 30px;
   justify-content: center;
   display: flex;
@@ -1952,8 +1958,8 @@ blockquote {
 }
 
 .background-video {
-  width: 100vw;
-  min-width: 100vw;
+  width: 100%;
+  min-width: 100%;
   height: 100%;
   margin-top: auto;
 }
@@ -1986,7 +1992,8 @@ blockquote {
 .div-block-gradient {
   z-index: 4;
   background-image: linear-gradient(0deg, var(--colors--first-color) 31%, #fff0);
-  min-width: 1920px;
+  width: 100%;
+  min-width: 0;
   min-height: 150px;
   position: absolute;
   inset: auto 0% -4%;
@@ -2791,7 +2798,8 @@ blockquote {
     margin-bottom: 0;
   }
 
-  .nav-text.first.logo, .nav-text.second {
+  .nav-text.first.logo,
+  .nav-text.second {
     font-size: var(--button--nav-text);
   }
 
@@ -3613,7 +3621,9 @@ blockquote {
     justify-content: center;
   }
 
-  .subhead-main, .subhead-main.for-footer-title, .subhead-main.for-footer-details {
+  .subhead-main,
+  .subhead-main.for-footer-title,
+  .subhead-main.for-footer-details {
     font-size: 15px;
   }
 
@@ -3891,7 +3901,8 @@ blockquote {
   grid-area: 1 / 2 / 2 / 3;
 }
 
-#Tactil-intro.w-node-d79fa38c-8ecb-a176-9278-ba6c01f7913e-73323a60, #w-node-_792b4641-a9fb-f62b-7afe-d39f799b6293-73323a60 {
+#Tactil-intro.w-node-d79fa38c-8ecb-a176-9278-ba6c01f7913e-73323a60,
+#w-node-_792b4641-a9fb-f62b-7afe-d39f799b6293-73323a60 {
   grid-area: span 1 / span 1 / span 1 / span 1;
 }
 
@@ -3962,7 +3973,10 @@ blockquote {
   place-self: center;
 }
 
-#w-node-_217b704e-3e5a-6393-0141-58cbd53a5bc9-73323a64, #w-node-_217b704e-3e5a-6393-0141-58cbd53a5bdd-73323a64, #w-node-_217b704e-3e5a-6393-0141-58cbd53a5bd8-73323a64, #w-node-_217b704e-3e5a-6393-0141-58cbd53a5c23-73323a64 {
+#w-node-_217b704e-3e5a-6393-0141-58cbd53a5bc9-73323a64,
+#w-node-_217b704e-3e5a-6393-0141-58cbd53a5bdd-73323a64,
+#w-node-_217b704e-3e5a-6393-0141-58cbd53a5bd8-73323a64,
+#w-node-_217b704e-3e5a-6393-0141-58cbd53a5c23-73323a64 {
   grid-area: span 1 / span 1 / span 1 / span 1;
   place-self: start center;
 }
@@ -3972,7 +3986,20 @@ blockquote {
   place-self: stretch stretch;
 }
 
-#w-node-_217b704e-3e5a-6393-0141-58cbd53a5bce-73323a64, #w-node-_217b704e-3e5a-6393-0141-58cbd53a5bd3-73323a64, #w-node-_217b704e-3e5a-6393-0141-58cbd53a5bfb-73323a64, #w-node-_217b704e-3e5a-6393-0141-58cbd53a5c1e-73323a64, #w-node-_217b704e-3e5a-6393-0141-58cbd53a5c05-73323a64, #w-node-_217b704e-3e5a-6393-0141-58cbd53a5c19-73323a64, #w-node-_217b704e-3e5a-6393-0141-58cbd53a5be2-73323a64, #w-node-_217b704e-3e5a-6393-0141-58cbd53a5be7-73323a64, #w-node-_217b704e-3e5a-6393-0141-58cbd53a5bf1-73323a64, #w-node-_217b704e-3e5a-6393-0141-58cbd53a5bf6-73323a64, #w-node-_217b704e-3e5a-6393-0141-58cbd53a5c00-73323a64, #w-node-_217b704e-3e5a-6393-0141-58cbd53a5c0a-73323a64, #w-node-_217b704e-3e5a-6393-0141-58cbd53a5c0f-73323a64, #w-node-_217b704e-3e5a-6393-0141-58cbd53a5c14-73323a64 {
+#w-node-_217b704e-3e5a-6393-0141-58cbd53a5bce-73323a64,
+#w-node-_217b704e-3e5a-6393-0141-58cbd53a5bd3-73323a64,
+#w-node-_217b704e-3e5a-6393-0141-58cbd53a5bfb-73323a64,
+#w-node-_217b704e-3e5a-6393-0141-58cbd53a5c1e-73323a64,
+#w-node-_217b704e-3e5a-6393-0141-58cbd53a5c05-73323a64,
+#w-node-_217b704e-3e5a-6393-0141-58cbd53a5c19-73323a64,
+#w-node-_217b704e-3e5a-6393-0141-58cbd53a5be2-73323a64,
+#w-node-_217b704e-3e5a-6393-0141-58cbd53a5be7-73323a64,
+#w-node-_217b704e-3e5a-6393-0141-58cbd53a5bf1-73323a64,
+#w-node-_217b704e-3e5a-6393-0141-58cbd53a5bf6-73323a64,
+#w-node-_217b704e-3e5a-6393-0141-58cbd53a5c00-73323a64,
+#w-node-_217b704e-3e5a-6393-0141-58cbd53a5c0a-73323a64,
+#w-node-_217b704e-3e5a-6393-0141-58cbd53a5c0f-73323a64,
+#w-node-_217b704e-3e5a-6393-0141-58cbd53a5c14-73323a64 {
   grid-area: span 1 / span 1 / span 1 / span 1;
   place-self: center;
 }
@@ -3990,7 +4017,9 @@ blockquote {
   align-self: center;
 }
 
-#w-node-_5fbc8c97-5248-f982-f692-feeec2a0b198-73323a66, #w-node-d68b75e0-e472-138b-f256-c2b30adf4ef4-73323a66, #w-node-d68b75e0-e472-138b-f256-c2b30adf4ef5-73323a66 {
+#w-node-_5fbc8c97-5248-f982-f692-feeec2a0b198-73323a66,
+#w-node-d68b75e0-e472-138b-f256-c2b30adf4ef4-73323a66,
+#w-node-d68b75e0-e472-138b-f256-c2b30adf4ef5-73323a66 {
   grid-area: 1 / 2 / 2 / 3;
 }
 
@@ -4055,4 +4084,9 @@ blockquote {
   }
 }
 
-
+/* Fix: titles that slide in from the right made phones widen the page
+   and pushed the menu button off screen */
+html,
+body {
+  overflow-x: clip !important;
+}
